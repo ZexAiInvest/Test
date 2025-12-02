@@ -1,0 +1,17 @@
+scikit-learn
+pandas
+numpy
+prophet
+xgboost
+lightgbm
+shap
+aif360
+dowhy
+docker
+fastapi
+uvicorn
+optuna
+imbalanced-learn
+jupyter
+seaborn
+matplotlib
